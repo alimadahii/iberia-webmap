@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iberia WebMap Public</title>
+
+  <link rel="stylesheet" href="https://js.arcgis.com/4.30/esri/themes/light/main.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <h1>Iberia WebMap</h1>
+        <p>Layers and legend</p>
+      </div>
+
+      <section class="panel-card">
+        <h2>Layers</h2>
+        <div id="layerListDiv"></div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Legend</h2>
+        <div id="legendDiv"></div>
+      </section>
+    </aside>
+
+    <main id="mapPanel">
+      <div id="viewDiv"></div>
+    </main>
+  </div>
+
+  <script src="https://js.arcgis.com/4.30/"></script>
+  <script>
+    window.__WEBMAP_ID__ = "e2c37d054b0c4da1ada9fa8bb9ad68ec";
+  </script>
+  <script src="./app.js"></script>
+</body>
+</html>
